@@ -94,3 +94,4 @@ SELECT
     END AS product_segment
 FROM products
 ORDER BY rating DESC, product_price DESC;
+
