@@ -1,0 +1,40 @@
+import os
+from dotenv import load_dotenv
+from sqlalchemy import create_engine, text
+
+load_dotenv()
+
+DATABASE_URL = os.getenv("DATABASE_URL")
+
+if not DATABASE_URL:
+    raise ValueError("DATABASE_URL not found in .env file")
+
+engine = create_engine(
+    DATABASE_URL,
+    pool_pre_ping=True,
+    connect_args={"sslmode": "require"}
+)
+
+def test_connection():
+
+    try:
+        with engine.connect() as connection:
+
+            result = connection.execute(
+                text("SELECT current_database(), version()")
+            )
+
+            database_name, version = result.fetchone()
+
+            print("Database connection successful!")
+            print("Database:", database_name)
+            print("PostgreSQL version:", version)
+
+    except Exception as error:
+        print("Database connection failed!")
+        print("Error:", error)
+
+        raise
+
+if __name__ == "__main__":
+    test_connection()

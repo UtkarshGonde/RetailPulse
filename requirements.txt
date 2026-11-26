@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+lxml
+pandas
+numpy
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+pytest

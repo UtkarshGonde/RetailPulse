@@ -1,0 +1,45 @@
+{
+    "generated_at": "2026-11-26T12:28:15.096420",
+    "source_file": "data/processed/books_catalog_cleaned.csv",
+    "total_records": 1000,
+    "valid_records": 1000,
+    "rejected_records": 0,
+    "data_quality_score": 100.0,
+    "checks": [
+        {
+            "check_name": "missing_values",
+            "failed_records": 0,
+            "status": "PASS"
+        },
+        {
+            "check_name": "duplicate_product_url",
+            "failed_records": 0,
+            "status": "PASS"
+        },
+        {
+            "check_name": "invalid_price",
+            "failed_records": 0,
+            "status": "PASS"
+        },
+        {
+            "check_name": "invalid_rating",
+            "failed_records": 0,
+            "status": "PASS"
+        },
+        {
+            "check_name": "invalid_stock_quantity",
+            "failed_records": 0,
+            "status": "PASS"
+        },
+        {
+            "check_name": "invalid_currency",
+            "failed_records": 0,
+            "status": "PASS"
+        },
+        {
+            "check_name": "invalid_product_url",
+            "failed_records": 0,
+            "status": "PASS"
+        }
+    ]
+}

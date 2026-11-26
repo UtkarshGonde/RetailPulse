@@ -1,0 +1,15 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+logs/
+*.log
+data/raw/
+data/processed/
+data/rejected/
+
+# Generated quality reports
+reports/data_quality_report_*.json
